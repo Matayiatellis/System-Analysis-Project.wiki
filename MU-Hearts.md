@@ -11,7 +11,7 @@
 # Initial Wireframe sketch
 Below is a draft sketch of the UI (wireframe mockup):
 <!-- We'll link to our diagram in the diagrams folder within our repository -->
-![Wireframe for mobile app conversion](/Users/matayiatellis/Library/Messages/Attachments/a6/06/D1AA6A95-965F-4086-9CD6-C78AA8DDA19A/IMG_1611.heic)
+![Wireframe for mobile app conversion](71D9671E-4079-45D7-913A-420ECD9C0C40.heic)
 <!-- ## = Heading 2 just like Word but made for websites to render -->
 <!-- using 1. and then each other number sets up a numbered list (use * for bullet-points) -->
 ## List of essential functions
