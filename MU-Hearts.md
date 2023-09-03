@@ -3,7 +3,7 @@
 <!-- Show how to build a heading and add the headers for the design -->
 <!-- the *** = add a horizontal line to split these up -->
 # This is an example of a design artifact for wireframes, class diagrams, and to be used for other artifacts.
-![]
+![][Picture1](https://github.com/Matayiatellis/System-Analysis-Project/assets/142854665/f6803efa-3d78-4bb4-b2b6-1e5e4b9968e7)
 ***
 
 <!-- Heading one contains the initial wireframe, you add heading using "#" at the start of the line or the "h1" to "h3" above -->
@@ -43,3 +43,4 @@ No other items were removed from the initial mockup.
 
 <!-- now you'll add your (draft) class diagram here with the sections referenced in class -->
 ![Class](https://github.com/Matayiatellis/System-Analysis-Project/assets/142854665/54aece8b-b18d-4e68-a9d1-62c436646d33)
+!
