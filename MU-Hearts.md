@@ -1,4 +1,5 @@
-!Welcome to the System-Analysis-Project wiki!
+!Welcome to the System-Analysis-Project  wiki!
+Partner Doran Sanders
 <!-- this is a comment: anything between a "not arrow" and "end arrow" don't show up but exist" -->
 <!-- Show how to build a heading and add the headers for the design -->
 <!-- the *** = add a horizontal line to split these up -->
@@ -17,8 +18,9 @@ Below is a draft sketch of the UI (wireframe mockup):
 <!-- using 1. and then each other number sets up a numbered list (use * for bullet-points) -->
 ## List of essential functions
 A review of the existing website with feedback from the student body, provided the following 4 essential functions of the homepage.
-1. Enter them here based on your notes
-2. From Monday's class
+1. People, this is the general population that want to access millikin we decided that MU Hearts was going to be exclusive to people that are going to Millikin and not something access to the general public
+2. Student, Due to MU hearts being an exclusive app that only people with Millikin ID's can access you wound need this to verify that you go here, also your major and factors such as sports/clubs will determine the kind of content you get.
+3. MU Hearts Employee, there jobs are to manage app, create/upload content.
 
 <!-- Now we'll add the issues from web to mobile: underscore (_) = italic whatever between, double (__) = bold it or just use the menu -->
 ## Changes made to convert functions
@@ -32,10 +34,10 @@ If the conversion is shown in the wireframe, make sure to reference it (_in the 
 Here we list any items removed due to space restrictions and why they were ("not an essential function")
 
 <!-- see list (1.) new line then 4 spaces and * give you a sublist -->
-1. 3 of the 5 "apply now" buttons
-    * Due to the small screen size we only kept the essential so it doesn't seem like we're just shouting at people
-2. the other thing
-    * a reason here
+1. Took off MU News
+    * Due to the small screen size we only kept the essential functions the news funnction does not get used a lot based of my experience. rarely new gets posted, but I kept MU Alerts.
+2. Took off MU Stream
+    * The apps that are listed in my stream are not as efficient on a phone rather than a computer.
 
 No other items were removed from the initial mockup.
 
