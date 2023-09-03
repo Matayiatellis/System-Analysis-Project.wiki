@@ -42,3 +42,4 @@ No other items were removed from the initial mockup.
 ***
 
 <!-- now you'll add your (draft) class diagram here with the sections referenced in class -->
+![Class](https://github.com/Matayiatellis/System-Analysis-Project/assets/142854665/54aece8b-b18d-4e68-a9d1-62c436646d33)
