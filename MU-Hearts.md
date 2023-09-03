@@ -11,7 +11,8 @@
 # Initial Wireframe sketch
 Below is a draft sketch of the UI (wireframe mockup):
 <!-- We'll link to our diagram in the diagrams folder within our repository -->
-![Wireframe for mobile app conversion](71D9671E-4079-45D7-913A-420ECD9C0C40.heic)
+![Wireframe for mobile app conversion](https://github.com/Matayiatellis/System-Analysis-Project/assets/142854665/f98d37dd-6485-4c0e-a36c-979c6b86e416)
+
 <!-- ## = Heading 2 just like Word but made for websites to render -->
 <!-- using 1. and then each other number sets up a numbered list (use * for bullet-points) -->
 ## List of essential functions
