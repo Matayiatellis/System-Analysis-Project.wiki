@@ -40,7 +40,7 @@ Here we list any items removed due to space restrictions and why they were ("not
 No other items were removed from the initial mockup.
 
 How does this part of OODA, breaking down a project into needed objects and functions, help with planning? When might it not be the planning method & why?
-Planning this project while using OODA helped by giving us a visualization of what we need to create for this project to work. 
+Planning this project while using OODA helped by giving us a visualization of what we need to create for this project to work. It might not be a planning method anymore when all of your steps are checking up and you're just repeating steps. 
 ***
 
 <!-- now you'll add your (draft) class diagram here with the sections referenced in class -->
