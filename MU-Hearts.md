@@ -24,9 +24,8 @@ A review of the existing website with feedback from the student body, provided t
 
 <!-- Now we'll add the issues from web to mobile: underscore (_) = italic whatever between, double (__) = bold it or just use the menu -->
 ## Changes made to convert functions
-Add a (quick, few sentences) paragraph explaining the problems converting some parts of the page to a mobile app. This is an important section for your resume because its showing you can both identify and solve an problems.
 
-If the conversion is shown in the wireframe, make sure to reference it (_in the wireframe you can see that we converted the hamburger menu to a hotdog_).
+In the wireframe you can see that we converted the hotdog menu to a hamburger, we decided that this would be helpful for students/employees to get to what they need. We also put alerts on top of the screen instead of at the bottom, so people know what's going on campus. 
 
 <!-- finally we'll add the removed items -->
 <!-- you can combine the 1. list with the * list to get sublists (use 4 spaces to denote the sublist) -->
