@@ -1,5 +1,5 @@
 !Welcome to the System-Analysis-Project  wiki!
-Partner Doran Sanders
+****Partner Doran Sanders
 <!-- this is a comment: anything between a "not arrow" and "end arrow" don't show up but exist" -->
 <!-- Show how to build a heading and add the headers for the design -->
 <!-- the *** = add a horizontal line to split these up -->
