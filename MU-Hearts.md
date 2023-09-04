@@ -18,9 +18,9 @@ Below is a draft sketch of the UI (wireframe mockup):
 <!-- using 1. and then each other number sets up a numbered list (use * for bullet-points) -->
 ## List of essential functions
 A review of the existing website with feedback from the student body, provided the following 4 essential functions of the homepage.
-1. People, this is the general population that want to access millikin we decided that MU Hearts was going to be exclusive to people that are going to Millikin and not something access to the general public
-2. Student, Due to MU hearts being an exclusive app that only people with Millikin ID's can access you wound need this to verify that you go here, also your major and factors such as sports/clubs will determine the kind of content you get.
-3. MU Hearts Employee, there jobs are to manage app, create/upload content.
+1. People, this is the general population that wants to access Millikin we decided that MU Hearts was going to be exclusive to people that are going to Millikin and not something accessible to the general public.
+2. Student, Due to MU hearts being an exclusive app that only people with Millikin ID's can access you wound need this to verify that you go here. Also your major and factors such as sports/clubs will determine the kind of content you get.
+3. MU Hearts Employees, their jobs are to manage the app and create/upload content.
 
 <!-- Now we'll add the issues from web to mobile: underscore (_) = italic whatever between, double (__) = bold it or just use the menu -->
 ## Changes made to convert functions
