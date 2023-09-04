@@ -37,8 +37,8 @@ Here we list any items removed due to space restrictions and why they were ("not
     * Due to the small screen size we only kept the essential functions the news funnction does not get used a lot based of my experience. rarely new gets posted, but I kept MU Alerts.
 2. Took off MU Stream
     * The apps that are listed in my stream are not as efficient on a phone rather than a computer.
-
 No other items were removed from the initial mockup.
+
 How does this part of OODA, breaking down a project into needed objects and functions, help with planning? When might it not be the planning method & why?
 Planning this project while using OODA helped by giving us a visualization of what we need to create for this project to work. 
 ***
