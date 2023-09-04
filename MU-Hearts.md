@@ -40,6 +40,8 @@ Here we list any items removed due to space restrictions and why they were ("not
 
 No other items were removed from the initial mockup.
 
+: "How does this part of OODA, breaking down a project into needed objects and functions, help with planning? When might it not be the planning method & why?"
+
 ***
 
 <!-- now you'll add your (draft) class diagram here with the sections referenced in class -->
