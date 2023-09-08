@@ -24,7 +24,7 @@ A review of the existing website with feedback from the student body, provided t
 <!-- Now we'll add the issues from web to mobile: underscore (_) = italic whatever between, double (__) = bold it or just use the menu -->
 ## Changes made to convert functions
 
-In the wireframe you can see that we converted the hotdog menu to a hamburger, we decided that this would be helpful for students/employees to get to what they need. We also put alerts on top of the screen instead of at the bottom, so people know what's going on campus. 
+In the wireframe you can see that we converted the hotdog menu to a hamburger, we decided that this would be helpful for students/employees to get to the athletics page. On the athletic page 2, we kept it simple we only kept things such as recruit me, athletic department, sport teams, and other general information would be on page 1. We changed to images being a key factor because of pictures are better than words sometimes. 
 
 <!-- finally we'll add the removed items -->
 <!-- you can combine the 1. list with the * list to get sublists (use 4 spaces to denote the sublist) -->
