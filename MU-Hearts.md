@@ -35,9 +35,9 @@ Here we list any items removed due to space restrictions and why they were ("not
 1. Homepage
     * Due to the small screen size we only kept the essential functions the news function does not get used a lot based of my experience. rarely new gets posted, but I kept Alerts.
 2. Athletics
-    * added more pictures for sport team, info and a lot of drop down information for the atletics. We put the search bar at the bottom of the page. 
+    * added more pictures for sport team, info and a lot of drop down information for the athletics. We put the search bar at the bottom of the page. 
 3. Womens Basketball 
-    * only one thing was added, just wanted it to fit the important stuff on the screen. Added videoss of previous game to keep people engaged with women sports. 
+    * only one thing was added, just wanted it to fit the important stuff on the screen. Added videos of previous game to keep people engaged with women sports. 
 No other items were removed from the initial mockup.
 How does this part of OODA, breaking down a project into needed objects and functions, help with planning? When might it not be the planning method & why?
 Planning this project while using OODA helped by giving us a visualization of what we need to create for this project to work. It might not be a planning method longterm usage because OODA method is better for quick decision making.
