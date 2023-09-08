@@ -38,8 +38,6 @@ Here we list any items removed due to space restrictions and why they were ("not
     * added more pictures for sport team, info and a lot of drop down information for the athletics. We put the search bar at the bottom of the page. 
 3. Womens Basketball 
     * This has changed from the Millikin website due to size on the screen of the phone. We added more videos of the Womens team, Millikins social media pages. No other items were removed from the initial mockup.
-How does this part of OODA, breaking down a project into needed objects and functions, help with planning? When might it not be the planning method & why?
-Planning this project while using OODA helped by giving us a visualization of what we need to create for this project to work. It might not be a planning method longterm usage because OODA method is better for quick decision making.
 ***
 
 <!-- now you'll add your (draft) class diagram here with the sections referenced in class -->
