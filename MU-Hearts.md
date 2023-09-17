@@ -4,8 +4,7 @@ Partner Doran Sanders
 <!-- Show how to build a heading and add the headers for the design -->
 <!-- the *** = add a horizontal line to split these up -->
 # This is an example of a design artifact for wireframes, class diagrams, and to be used for other artifacts.
-![image](https://github.com/Matayiatellis/System-Analysis-Project/assets/142854665/177be6d1-6bb9-4a10-9588-c7ea4977cd12)***
-
+!![image](https://github.com/Matayiatellis/System-Analysis-Project/assets/142854665/dbe4a9b9-b4a4-4c75-ab86-a5e1ea33e254)
 <!-- Heading one contains the initial wireframe, you add heading using "#" at the start of the line or the "h1" to "h3" above -->
 <!-- # = heading number (so ### = h3) -->
 # Initial Wireframe sketch
