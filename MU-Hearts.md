@@ -11,7 +11,7 @@ Partner Doran Sanders
 # Initial Wireframe sketch
 Below is a draft sketch of the UI (wireframe mockup):
 <!-- We'll link to our diagram in the diagrams folder within our repository -->
-!![image](https://github.com/Matayiatellis/System-Analysis-Project/assets/142854665/2ac66807-187f-463e-b668-3e914a87d065)
+![image](https://github.com/Matayiatellis/System-Analysis-Project/assets/142854665/f717af1a-aa15-4f94-a702-16f44b5cf8a6)
 <!-- ## = Heading 2 just like Word but made for websites to render -->
 <!-- using 1. and then each other number sets up a numbered list (use * for bullet-points) -->
 ## List of essential functions
