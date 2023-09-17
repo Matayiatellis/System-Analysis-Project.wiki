@@ -5,7 +5,7 @@ Partner Doran Sanders
 <!-- the *** = add a horizontal line to split these up -->
 # This is an example of a design artifact for wireframes, class diagrams, and to be used for other artifacts.
 !![image](https://github.com/Matayiatellis/System-Analysis-Project/assets/142854665/dbe4a9b9-b4a4-4c75-ab86-a5e1ea33e254)
-
+![image](https://github.com/Matayiatellis/System-Analysis-Project/assets/142854665/39402f76-0f23-4fbe-bbb0-650dd0331c51)
 <!-- Heading one contains the initial wireframe, you add heading using "#" at the start of the line or the "h1" to "h3" above -->
 <!-- # = heading number (so ### = h3) -->
 # Initial Wireframe sketch
