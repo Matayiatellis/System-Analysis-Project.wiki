@@ -16,14 +16,14 @@ Below is a draft sketch of the UI (wireframe mockup):
 <!-- using 1. and then each other number sets up a numbered list (use * for bullet-points) -->
 ## List of essential functions
 A review of the existing website with feedback from the student body, provided the following 4 essential functions of the homepage.
-1. Homepage, Phone based we provided all information on the homepage and added hamburger drop downs because it would be easier for phones/tablets. We kept Millikin information about the school down on the bottom that's important key factor if students are applying. t
-2. Athletics, kept the vertical and horizontal view so students can switch whatever view they want. Information kept to what would be fitted on the screens. 
-3. Millikin Womens Basketball, more detailed view of Womens basketball. 
+1. Homepage, Phone based we provided all information on the homepage and added hamburger drop-downs because it would be easier for phones/tablets. We kept Millikin's information about the school down at the bottom that's an important key factor if students are applying. t
+2. Students/people, Due to MU hearts being an exclusive app that only people at Millikin IDs can access you would need this to verify that you go there. Also, your major and factors such as sports/clubs will determine the kind of content you get.
+3. MU Hearts, their jobs are to manage the app and create/upload content. 
 
 <!-- Now we'll add the issues from web to mobile: underscore (_) = italic whatever between, double (__) = bold it or just use the menu -->
 ## Changes made to convert functions
 
-In the wireframe you can see that we converted the hotdog menu to a hamburger, we decided that this would be helpful for students/employees to get to the athletics page. On the athletic page 2, we kept it simple we only kept things such as recruit me, athletic department, sport teams, and other general information would be on page 1. We changed to images being a key factor because of pictures are better than words sometimes. 
+In the wireframe you can see that we converted the hotdog menu to a hamburger, we decided that this would be helpful for students/employees to get what they need. We also put alerts on top of the screen instead of at the bottom. We changed to images being a key factor because pictures are better than words sometimes. 
 
 <!-- finally we'll add the removed items -->
 <!-- you can combine the 1. list with the * list to get sublists (use 4 spaces to denote the sublist) -->
@@ -32,12 +32,10 @@ Here we list any items removed due to space restrictions and why they were ("not
 
 <!-- see list (1.) new line then 4 spaces and * give you a sublist -->
 1. Homepage
-    * Due to the small screen size we only kept the essential functions the news function does not get used a lot based of my experience. rarely new gets posted, but I kept Alerts.
-2. Athletics
-    * added more pictures for sport team, info and a lot of drop down information for the athletics. We put the search bar at the bottom of the page. 
-3. Womens Basketball 
-    * This has changed from the Millikin website due to size on the screen of the phone. We added more videos of the Womens team, Millikins social media pages. No other items were removed from the initial mockup.
-***
+    * Due to the small screen size we only kept the essential functions the news function does not get used a lot based on my experience. rarely new gets posted, but I kept Alerts.
+2. Took off MU News
+    * The apps that are listed in the stream are not as efficient on a phone rather than a computer. No other items were removed from the initial mockup. 
+
 
 <!-- now you'll add your (draft) class diagram here with the sections referenced in class -->
 ![Class](https://github.com/Matayiatellis/System-Analysis-Project/assets/142854665/54aece8b-b18d-4e68-a9d1-62c436646d33)
