@@ -1,9 +1,7 @@
-![IMG_0521](https://github.com/Matayiatellis/System-Analysis-Project/assets/142854665/11303bc3-81cb-42a0-b9b7-af6a2b7536cc)
-![IMG_0522](https://github.com/Matayiatellis/System-Analysis-Project/assets/142854665/8d6de667-4793-4ef6-9b46-cdb92a7765cf)
-![IMG_0523](https://github.com/Matayiatellis/System-Analysis-Project/assets/142854665/4e6f1b50-f1fe-4891-8fc0-d8a4b178b3ac)
-![IMG_0524](https://github.com/Matayiatellis/System-Analysis-Project/assets/142854665/86a4ab26-bb42-4a5d-b721-5301f3a83045)
-![IMG_0525](https://github.com/Matayiatellis/System-Analysis-Project/assets/142854665/5ec5c25d-0d01-4892-a15c-24f1c870896a)
-
+<img width="468" alt="image" src="https://github.com/Matayiatellis/System-Analysis-Project/assets/142854665/778254a6-3bf1-44bb-b6d0-e33ac4886f24">
+<img width="468" alt="image" src="https://github.com/Matayiatellis/System-Analysis-Project/assets/142854665/d06d381c-2972-49eb-b015-08052d2c1b7f">
+<img width="468" alt="image" src="https://github.com/Matayiatellis/System-Analysis-Project/assets/142854665/1bff7fd4-822a-47f3-aedf-f55af1c70716">
+<img width="468" alt="image" src="https://github.com/Matayiatellis/System-Analysis-Project/assets/142854665/546a1f5a-6b9f-4a48-81c6-852294d4bca7">
 
 We have chosen these questions to understand better what student or student-athlete is getting involved in our project. These questions will help us understand the data from their race, if they are in any clubs, etc. It makes it easier for us when all of the statistics come if we need to update more information on our Mu Hearts webpage. Rating over a multiple choice will be easier because you understand the level that they want your website to be. For example, if you ask to rate this background from a 0-10 and they give you a 7 and a reasoning then you have learned more from that rating rather than from a yes and a no question. Background color would just set the idea of what you want your project to be like, we chose white because it looks professional. The images give you a meaning of how to answer the question and make you not second guess yourself in a certain way. I also think it can connect with the person who's taking the survey and make them comfortable. 
 
