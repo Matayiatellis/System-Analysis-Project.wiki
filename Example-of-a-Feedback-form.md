@@ -1,1 +1,5 @@
-e
+![IMG_0521](https://github.com/Matayiatellis/System-Analysis-Project/assets/142854665/11303bc3-81cb-42a0-b9b7-af6a2b7536cc)
+![IMG_0522](https://github.com/Matayiatellis/System-Analysis-Project/assets/142854665/8d6de667-4793-4ef6-9b46-cdb92a7765cf)
+![IMG_0523](https://github.com/Matayiatellis/System-Analysis-Project/assets/142854665/4e6f1b50-f1fe-4891-8fc0-d8a4b178b3ac)
+![IMG_0524](https://github.com/Matayiatellis/System-Analysis-Project/assets/142854665/86a4ab26-bb42-4a5d-b721-5301f3a83045)
+![IMG_0525](https://github.com/Matayiatellis/System-Analysis-Project/assets/142854665/5ec5c25d-0d01-4892-a15c-24f1c870896a)
