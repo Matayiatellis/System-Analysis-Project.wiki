@@ -2,6 +2,8 @@
 - User
 - System 
 - Youtube
+
+
  **Sunny Day Scenario**
 - Students open the app
 - Students enter Millikin email and password for verification 
@@ -12,6 +14,9 @@
 - Students search up Psychology 
 - System searches up and presents Psychology videos
 - System redirects user to YouTube video 
+
+
+
 **Alternate Paths**
 - Students open the app
 - Students enter Millikin email and password for Verfication 
