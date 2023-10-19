@@ -31,5 +31,7 @@
 - Systems Provided an introduction to the MU Hearts website
 - Students search for Psychology 
 - System searches up and present Psychology videos 
-- Student clicks link to YouTube video 
+- Student clicks a link to a YouTube video 
 - System redirects the user to Youtube 
+
+As a student I want to log into my MU Hearts account so that I connect with other students who are involved in the same activities as me so that I can build more friendships on Millikin campus. Given that it would help the feedback to the builder when we are using the chat room privately or in public. When putting in my email address or just username it gives me an idea of what steps I need to help me get to the final step. This should take about 20-30 minutes for someone to make a MU Hearts profile/account because the steps are straightforward and help when you're stuck on something. 
