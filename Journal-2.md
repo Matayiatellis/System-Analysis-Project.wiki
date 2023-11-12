@@ -12,5 +12,6 @@ We have chosen the Kanban board because it’s helpful for us to understand the 
 The benefits of using the Kanban board are that it’s easy to use and manage. During big projects it’s easy for teams to check what needs to be done. Just an easy way to track down key points in the project. For us it also helps with collaboration because it helps us understand what’s going on in the project. Knowing who’s working on what, and what was completed and how it was completed. A disadvantage of the Kanban board is updating the board, just because you have so many steps for things to go into the board. By making sure all things are updated and not falling behind during the project. 
 
 I would say most of our project because it’s going to help us stay on track with things, such as updating it as soon as we change something throughout the plan. The Kanban board will help us stay organized and help the communication throughout the project expand. 
+
 [
-](itation: https://www.kodalia.com/blog/article/kanban-disadvantages/)
+](citation: https://www.kodalia.com/blog/article/kanban-disadvantages/)
